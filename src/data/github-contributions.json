@@ -1,44 +1,9 @@
 {
   "username": "Suraku237",
   "source": "https://github.com/users/Suraku237/contributions",
-  "collectedAt": "2026-11-28T20:16:21.932Z",
-  "total": 593,
+  "collectedAt": "2026-11-30T08:38:08.526Z",
+  "total": 584,
   "days": [
-    {
-      "date": "2025-11-23",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-24",
-      "count": 6,
-      "level": 2
-    },
-    {
-      "date": "2025-11-25",
-      "count": 3,
-      "level": 1
-    },
-    {
-      "date": "2025-11-26",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-27",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-28",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-11-29",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-11-30",
       "count": 0,
@@ -1856,6 +1821,16 @@
     },
     {
       "date": "2026-11-28",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-29",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-11-30",
       "count": 0,
       "level": 0
     }
